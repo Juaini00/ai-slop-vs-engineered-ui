@@ -27,6 +27,7 @@ Developers · Settings · signed-in user
 ```
 
 - No "Dashboard" item (Home is the dashboard), no "Profile" item (the user card opens it), no "Create" items (creating is an action on the page).
+- Scope of this example: only Home is designed. The other items are shown so the navigation reflects the whole product, but their pages are out of scope.
 - A count badge is allowed only where the number needs action (Disputes). No "New", "Pro" or "Beta" badges.
 
 ## 4. Colour
