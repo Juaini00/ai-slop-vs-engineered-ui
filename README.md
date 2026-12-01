@@ -52,9 +52,10 @@ The full reasoning is in [`PROCESS.md`](PROCESS.md) and [`DESIGN.md`](DESIGN.md)
 
 ## Honest credits
 
-- All HTML in this repo was written by AI agents (Claude, working in the Doop design canvas through OpenBot). I set the direction, wrote the review comments, rejected three iterations, sent the fourth back with comments, and approved the result. I did not hand-draw these screens.
+- All HTML in this repo was written by AI agents (Claude, working in the Doop design canvas through OpenBot). I set the direction, wrote the review comments, rejected three iterations and approved the fourth after a few comments. I did not hand-draw these screens.
 - "Kasflow", "Raka Roastery", all customers and all numbers are fictional example data. Names inside `before/one-prompt.html` (such as "PayFlow") were invented by the model and refer to no real company.
 - Style references were a few public Pinterest dashboard shots, used for mood only. They are not included here.
+- The models differ: the one-prompt baseline came from a fresh Claude Sonnet agent; the final screens came from the Claude agent I worked with in the design canvas. The claim here is about direction and review, not that the model was identical.
 - `DESIGN.md` and `CHECKLIST.md` were written by the agent from my review comments after the final design was approved. Only three versions (one prompt, before, final) are scored in the checklist; the rejected iterations were reviewed from screenshots and comments.
 
 ## Licence
