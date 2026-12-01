@@ -12,7 +12,7 @@ To compare like with like, the agent rebuilt those defaults on the full product 
 
 ## 2. Rejected: copying the references
 
-The agent was given two Pinterest dashboard shots as style references. Its first "improved" version reproduced one of them almost exactly: top pill navigation, a floating icon rail, the same card grid.
+The agent was given a few Pinterest dashboard shots as style references. Its first "improved" version reproduced one of them almost exactly: top pill navigation, a floating icon rail, the same card grid.
 
 > "kita hanya jadikan reference bukan copy semua bagiannya, setelah saya lihat hampir 100% sama"
 > *(References are for direction, not to copy every part; this is almost 100% the same.)*
@@ -58,6 +58,6 @@ One cobalt brand colour used as surfaces, Manrope + Geist, five-size scale, tabu
 ## What the engineer actually did
 
 - Rejected output that "looked fine" and said why, in one sentence each.
-- Turned each rejection into a rule in `DESIGN.md`, so the next round could not repeat it.
+- Had each rejection stored as a rule on the canvas (tokens, components, decision log), so the next round could not repeat it; after approval the agent consolidated them into `DESIGN.md`.
 - Reviewed rendered screenshots, not code.
 - Kept the AI feature to what can be verified: data, query, approval, limits.

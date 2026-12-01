@@ -1,6 +1,8 @@
 # DESIGN.md: contract for the agent
 
-This file is what the AI agent had to follow for the "after" dashboard. A model fills every gap in a brief with the most common choice; this contract removes the gaps.
+A model fills every gap in a brief with the most common choice; this contract removes the gaps.
+
+How it came to be: during the iterations, each rejection was stored as a rule on the design canvas (design tokens, components and a decision log that the agent read on every call). After the final design was approved, the agent consolidated those rules into this one file, so the next screen can start from it instead of from a blank prompt.
 
 ## 1. Product and user
 
