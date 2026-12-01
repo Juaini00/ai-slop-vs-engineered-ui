@@ -45,7 +45,7 @@ It returned, unprompted: a purple gradient background, glassmorphism cards, emoj
 - **One job per region.** Left: what happened (collected today, metrics, daily volume, recent payments). Right: what to do (needs attention, sorted by deadline, one real button each).
 - **Navigation by merchant jobs**, not by data tables: Home, *Get paid* (Payments, Invoices & links, Customers), *Manage money* (Balance & payouts, Disputes, Reports).
 - **One brand colour used as surfaces**, status colours only for status, two typefaces with tabular digits, a five-step type scale.
-- **Numbers that explain themselves:** every delta names its comparison; the chart has an axis, marks the payday peak and the VA outage.
+- **Numbers that explain themselves:** every delta names its comparison; the chart has an axis, marks the Nov 25 peak and the Nov 20 VA outage.
 - **AI that earns its place:** answers from account data, shows the query and sources, proposes an action that needs approval, states its limits (read-only, cannot move money). No sparkles, no "Beta" badge.
 
 The full reasoning is in [`PROCESS.md`](PROCESS.md) and [`DESIGN.md`](DESIGN.md).

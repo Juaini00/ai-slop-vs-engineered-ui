@@ -54,7 +54,7 @@ Banned: gradients as decoration, glow, glassmorphism, more than one accent, neon
 
 - Every delta names its comparison ("+7.2% vs October", "−0.8 pt VA timeouts on Nov 20"). A delta that cannot say what it compares to is removed.
 - A bad change is red even when the number goes up; a good change is green even when it goes down (refunds −12% is green).
-- Charts have a value axis, a unit in the subtitle, and annotate the one or two points that explain the period (payday peak, bank outage).
+- Charts have a value axis, a unit in the subtitle, and annotate the one or two points that explain the period (the peak day, a bank outage).
 
 ## 7. Lists and actions
 
